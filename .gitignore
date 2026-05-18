@@ -1,0 +1,13 @@
+# IntelliJ und Eclipse
+.idea/
+*.iml
+*.iws
+
+# Build Ordner (Gradle & Maven)
+build/
+target/
+out/
+.gradle/
+
+# Fertige Jars
+*.jar

@@ -1,0 +1,24 @@
+name: YodaKit
+version: '1.21.x'
+main: de.simon.yodakit.YodaKitPlugin
+api-version: '1.21'
+author: PaulGG
+description: Magisches Schwert mit Ability, Cooldown und MySQL-Stats.
+
+commands:
+  yodakit:
+    description: Gibt dir das Magische Schwert.
+    usage: /yodakit
+    permission: yodakit.command.kit
+  yodastats:
+    description: Zeigt gespeicherte Stats eines Spielers.
+    usage: /yodastats <spieler>
+    permission: yodakit.command.stats
+
+permissions:
+  yodakit.command.kit:
+    description: Erlaubt /yodakit
+    default: true
+  yodakit.command.stats:
+    description: Erlaubt /yodastats
+    default: op
