@@ -1,4 +1,4 @@
-package de.simon.yodakit.item;
+package de.paulgg.yodakit.item;
 
 import org.bukkit.ChatColor;
 import org.bukkit.Material;

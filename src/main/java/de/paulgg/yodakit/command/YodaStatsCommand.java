@@ -1,7 +1,7 @@
-package de.simon.yodakit.command;
+package de.paulgg.yodakit.command;
 
-import de.simon.yodakit.YodaKitPlugin;
-import de.simon.yodakit.data.PlayerStats;
+import de.paulgg.yodakit.YodaKitPlugin;
+import de.paulgg.yodakit.data.PlayerStats;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.command.Command;

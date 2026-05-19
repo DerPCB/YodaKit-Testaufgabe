@@ -1,7 +1,7 @@
-package de.simon.yodakit.listener;
+package de.paulgg.yodakit.listener;
 
-import de.simon.yodakit.YodaKitPlugin;
-import de.simon.yodakit.item.MagicSwordFactory;
+import de.paulgg.yodakit.YodaKitPlugin;
+import de.paulgg.yodakit.item.MagicSwordFactory;
 import org.bukkit.ChatColor;
 import org.bukkit.Location;
 import org.bukkit.Particle;

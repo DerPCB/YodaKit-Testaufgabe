@@ -1,6 +1,6 @@
 name: YodaKit
 version: '1.21.x'
-main: de.simon.yodakit.YodaKitPlugin
+main: de.paulgg.yodakit.YodaKitPlugin
 api-version: '1.21'
 author: PaulGG
 description: Magisches Schwert mit Ability, Cooldown und MySQL-Stats.

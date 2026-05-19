@@ -3,7 +3,7 @@ plugins {
     id("io.github.goooler.shadow") version "8.1.8"
 }
 
-group = "de.simon"
+group = "de.paulgg"
 version = "1.0.0"
 
 java {

@@ -1,8 +1,8 @@
-package de.simon.yodakit.data;
+package de.paulgg.yodakit.data;
 
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
-import de.simon.yodakit.YodaKitPlugin;
+import de.paulgg.yodakit.YodaKitPlugin;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

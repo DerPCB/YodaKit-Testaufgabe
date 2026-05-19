@@ -1,10 +1,10 @@
-package de.simon.yodakit;
+package de.paulgg.yodakit;
 
-import de.simon.yodakit.command.YodaKitCommand;
-import de.simon.yodakit.command.YodaStatsCommand;
-import de.simon.yodakit.data.DatabaseManager;
-import de.simon.yodakit.listener.AbilityListener;
-import de.simon.yodakit.util.CooldownManager;
+import de.paulgg.yodakit.command.YodaKitCommand;
+import de.paulgg.yodakit.command.YodaStatsCommand;
+import de.paulgg.yodakit.data.DatabaseManager;
+import de.paulgg.yodakit.listener.AbilityListener;
+import de.paulgg.yodakit.util.CooldownManager;
 import org.bukkit.NamespacedKey;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.java.JavaPlugin;

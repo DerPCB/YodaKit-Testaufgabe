@@ -1,4 +1,4 @@
-package de.simon.yodakit.data;
+package de.paulgg.yodakit.data;
 
 import java.util.UUID;
 

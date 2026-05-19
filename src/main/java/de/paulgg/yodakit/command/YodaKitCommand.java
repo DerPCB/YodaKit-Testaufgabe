@@ -1,7 +1,7 @@
-package de.simon.yodakit.command;
+package de.paulgg.yodakit.command;
 
-import de.simon.yodakit.YodaKitPlugin;
-import de.simon.yodakit.item.MagicSwordFactory;
+import de.paulgg.yodakit.YodaKitPlugin;
+import de.paulgg.yodakit.item.MagicSwordFactory;
 import org.bukkit.ChatColor;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;

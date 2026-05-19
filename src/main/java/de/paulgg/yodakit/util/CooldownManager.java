@@ -1,4 +1,4 @@
-package de.simon.yodakit.util;
+package de.paulgg.yodakit.util;
 
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
